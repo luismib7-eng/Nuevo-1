@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Variables de marca (ajusta al tono exacto de tu logo) */
+:root{
+  --brand: #198754;
+  --brand-dark: #11633D;
+  --brand-light: #25A468;
+  --accent: #E6F5EC;
+}
+
+/* Tipografía base suave */
+html { scroll-behavior: smooth; }
+body { @apply text-slate-900; }
+.section-title { @apply text-3xl md:text-4xl font-semibold tracking-tight; }
+.soft-card { @apply rounded-2xl border-0 shadow-md bg-white; }
